@@ -1,0 +1,12 @@
+# Local and generated files
+.env
+.env.*
+!.env.example
+*.class
+build/
+target/
+.idea/
+.settings/
+.project
+.classpath
+.DS_Store
