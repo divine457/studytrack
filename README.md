@@ -17,7 +17,7 @@ A personal study and goal tracker built with Java Servlets, JSP, and MySQL.
    docker run --rm -p 8080:8080 -e DB_URL="jdbc:mysql://HOST:PORT/DATABASE?useSSL=true&serverTimezone=Asia/Tokyo" -e DB_USER="YOUR_DB_USER" -e DB_PASS="YOUR_DB_PASSWORD" studytrack
    ```
 
-4. Open <http://localhost:8080/JavaServ/>.
+4. Open <http://localhost:8080/JavaServ/index1.html>.
 
 Never put a real database password in source files or commit it to GitHub. The demo page loads without a database; the dashboard, goals, and tasks need a reachable MySQL database with the tables in `portfolio.sql`.
 
